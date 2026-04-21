@@ -26,4 +26,8 @@ The follow-up patch on v0.1.0 will introduce an external scanner (`src/scanner.c
 
 ## Extraction
 
-This grammar lives in the main Blue CSV repo during early development. Before v0.1.0 ships it will be extracted to its own repo (`tree-sitter-csv`) and referenced from `extension.toml` by pinned commit, per tree-sitter convention.
+This grammar lives inside the [Blue CSV repo](https://github.com/anistark/bluecsv) during early development. Before v0.1.0 ships it will either be split into its own repo (`anistark/tree-sitter-csv`) or continue as a subdirectory — Zed's grammar fetcher needs a cloneable ref, so the final shape depends on which path we take. Referenced from `extension.toml` by pinned commit either way.
+
+## License
+
+MIT. See the [`LICENSE`](../../LICENSE) in the repo root.

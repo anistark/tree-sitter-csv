@@ -2,6 +2,9 @@
   "name": "tree-sitter-csv",
   "version": "0.1.0",
   "description": "CSV grammar for Blue CSV.",
+  "author": "Kumar Anirudha",
+  "license": "MIT",
+  "repository": "github:anistark/bluecsv",
   "main": "grammar.js",
   "types": "bindings/node",
   "scripts": {
