@@ -1,6 +1,6 @@
 # tree-sitter-csv
 
-The CSV grammar used by Blue CSV.
+The CSV grammar used by [Blue CSV](https://github.com/anistark/bluecsv).
 
 ## Nodes
 
@@ -19,10 +19,10 @@ npm run generate
 npm test
 ```
 
-## Extraction
+## Prior art
 
-This grammar lives inside the [Blue CSV repo](https://github.com/anistark/bluecsv) during early development. Before v0.1.0 ships it will either be split into its own repo (`anistark/tree-sitter-csv`) or continue as a subdirectory — Zed's grammar fetcher needs a cloneable ref, so the final shape depends on which path we take. Referenced from `extension.toml` by pinned commit either way.
+[tree-sitter-grammars/tree-sitter-csv](https://github.com/tree-sitter-grammars/tree-sitter-csv) is a generic CSV grammar with a single `field` node type. This one diverges by emitting `field_1`..`field_10` / `field_overflow` so rainbow-column highlighting works through tree-sitter queries alone, without runtime column counting.
 
 ## License
 
-MIT. See the [`LICENSE`](../../LICENSE) in the repo root.
+MIT. See the [`LICENSE`](./LICENSE) in the repo root.
