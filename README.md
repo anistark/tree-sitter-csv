@@ -6,7 +6,8 @@ The CSV grammar used by Blue CSV.
 
 - `file` — top-level.
 - `row` — one record.
-- `field` — a single cell; `quoted_field` or `unquoted_field`.
+- `field_1` .. `field_10` — positional wrappers for the first ten cells in a row. Each wraps a `quoted_field` or `unquoted_field`. Positional nodes drive rainbow-column highlighting.
+- `field_overflow` — every cell past the tenth in a row, same wrapper shape.
 - `quoted_field` — double-quoted, supports escaped quotes (`""`) and embedded newlines.
 - `unquoted_field` — everything else up to the next `,`, `\r`, or `\n`.
 
@@ -17,12 +18,6 @@ npm install
 npm run generate
 npm test
 ```
-
-## Known limitations in v0.1.0
-
-**Rainbow-column highlighting is not yet wired.** Tree-sitter query patterns cannot express "the Nth child of row" without an external scanner, so the grammar currently tags every field with the same `@string` scope.
-
-The follow-up patch on v0.1.0 will introduce an external scanner (`src/scanner.c`) that tracks column position and emits distinct node types: `field_1` through `field_10`, then `field_overflow` for column 11+. At that point `highlights.scm` can map each to a `@rainbow.N` scope.
 
 ## Extraction
 

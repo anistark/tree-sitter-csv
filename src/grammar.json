@@ -47,27 +47,260 @@
       "members": [
         {
           "type": "SYMBOL",
-          "name": "field"
+          "name": "field_1"
         },
         {
-          "type": "REPEAT",
-          "content": {
-            "type": "SEQ",
-            "members": [
-              {
-                "type": "STRING",
-                "value": ","
-              },
-              {
-                "type": "SYMBOL",
-                "name": "field"
-              }
-            ]
-          }
+          "type": "CHOICE",
+          "members": [
+            {
+              "type": "SEQ",
+              "members": [
+                {
+                  "type": "STRING",
+                  "value": ","
+                },
+                {
+                  "type": "SYMBOL",
+                  "name": "field_2"
+                },
+                {
+                  "type": "CHOICE",
+                  "members": [
+                    {
+                      "type": "SEQ",
+                      "members": [
+                        {
+                          "type": "STRING",
+                          "value": ","
+                        },
+                        {
+                          "type": "SYMBOL",
+                          "name": "field_3"
+                        },
+                        {
+                          "type": "CHOICE",
+                          "members": [
+                            {
+                              "type": "SEQ",
+                              "members": [
+                                {
+                                  "type": "STRING",
+                                  "value": ","
+                                },
+                                {
+                                  "type": "SYMBOL",
+                                  "name": "field_4"
+                                },
+                                {
+                                  "type": "CHOICE",
+                                  "members": [
+                                    {
+                                      "type": "SEQ",
+                                      "members": [
+                                        {
+                                          "type": "STRING",
+                                          "value": ","
+                                        },
+                                        {
+                                          "type": "SYMBOL",
+                                          "name": "field_5"
+                                        },
+                                        {
+                                          "type": "CHOICE",
+                                          "members": [
+                                            {
+                                              "type": "SEQ",
+                                              "members": [
+                                                {
+                                                  "type": "STRING",
+                                                  "value": ","
+                                                },
+                                                {
+                                                  "type": "SYMBOL",
+                                                  "name": "field_6"
+                                                },
+                                                {
+                                                  "type": "CHOICE",
+                                                  "members": [
+                                                    {
+                                                      "type": "SEQ",
+                                                      "members": [
+                                                        {
+                                                          "type": "STRING",
+                                                          "value": ","
+                                                        },
+                                                        {
+                                                          "type": "SYMBOL",
+                                                          "name": "field_7"
+                                                        },
+                                                        {
+                                                          "type": "CHOICE",
+                                                          "members": [
+                                                            {
+                                                              "type": "SEQ",
+                                                              "members": [
+                                                                {
+                                                                  "type": "STRING",
+                                                                  "value": ","
+                                                                },
+                                                                {
+                                                                  "type": "SYMBOL",
+                                                                  "name": "field_8"
+                                                                },
+                                                                {
+                                                                  "type": "CHOICE",
+                                                                  "members": [
+                                                                    {
+                                                                      "type": "SEQ",
+                                                                      "members": [
+                                                                        {
+                                                                          "type": "STRING",
+                                                                          "value": ","
+                                                                        },
+                                                                        {
+                                                                          "type": "SYMBOL",
+                                                                          "name": "field_9"
+                                                                        },
+                                                                        {
+                                                                          "type": "CHOICE",
+                                                                          "members": [
+                                                                            {
+                                                                              "type": "SEQ",
+                                                                              "members": [
+                                                                                {
+                                                                                  "type": "STRING",
+                                                                                  "value": ","
+                                                                                },
+                                                                                {
+                                                                                  "type": "SYMBOL",
+                                                                                  "name": "field_10"
+                                                                                },
+                                                                                {
+                                                                                  "type": "REPEAT",
+                                                                                  "content": {
+                                                                                    "type": "SEQ",
+                                                                                    "members": [
+                                                                                      {
+                                                                                        "type": "STRING",
+                                                                                        "value": ","
+                                                                                      },
+                                                                                      {
+                                                                                        "type": "SYMBOL",
+                                                                                        "name": "field_overflow"
+                                                                                      }
+                                                                                    ]
+                                                                                  }
+                                                                                }
+                                                                              ]
+                                                                            },
+                                                                            {
+                                                                              "type": "BLANK"
+                                                                            }
+                                                                          ]
+                                                                        }
+                                                                      ]
+                                                                    },
+                                                                    {
+                                                                      "type": "BLANK"
+                                                                    }
+                                                                  ]
+                                                                }
+                                                              ]
+                                                            },
+                                                            {
+                                                              "type": "BLANK"
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    },
+                                                    {
+                                                      "type": "BLANK"
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "type": "BLANK"
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "BLANK"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "BLANK"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "BLANK"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BLANK"
+            }
+          ]
         }
       ]
     },
-    "field": {
+    "field_1": {
+      "type": "SYMBOL",
+      "name": "_field"
+    },
+    "field_2": {
+      "type": "SYMBOL",
+      "name": "_field"
+    },
+    "field_3": {
+      "type": "SYMBOL",
+      "name": "_field"
+    },
+    "field_4": {
+      "type": "SYMBOL",
+      "name": "_field"
+    },
+    "field_5": {
+      "type": "SYMBOL",
+      "name": "_field"
+    },
+    "field_6": {
+      "type": "SYMBOL",
+      "name": "_field"
+    },
+    "field_7": {
+      "type": "SYMBOL",
+      "name": "_field"
+    },
+    "field_8": {
+      "type": "SYMBOL",
+      "name": "_field"
+    },
+    "field_9": {
+      "type": "SYMBOL",
+      "name": "_field"
+    },
+    "field_10": {
+      "type": "SYMBOL",
+      "name": "_field"
+    },
+    "field_overflow": {
+      "type": "SYMBOL",
+      "name": "_field"
+    },
+    "_field": {
       "type": "CHOICE",
       "members": [
         {

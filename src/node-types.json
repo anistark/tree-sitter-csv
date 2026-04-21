@@ -1,6 +1,196 @@
 [
   {
-    "type": "field",
+    "type": "field_1",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "quoted_field",
+          "named": true
+        },
+        {
+          "type": "unquoted_field",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "field_10",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "quoted_field",
+          "named": true
+        },
+        {
+          "type": "unquoted_field",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "field_2",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "quoted_field",
+          "named": true
+        },
+        {
+          "type": "unquoted_field",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "field_3",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "quoted_field",
+          "named": true
+        },
+        {
+          "type": "unquoted_field",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "field_4",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "quoted_field",
+          "named": true
+        },
+        {
+          "type": "unquoted_field",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "field_5",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "quoted_field",
+          "named": true
+        },
+        {
+          "type": "unquoted_field",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "field_6",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "quoted_field",
+          "named": true
+        },
+        {
+          "type": "unquoted_field",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "field_7",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "quoted_field",
+          "named": true
+        },
+        {
+          "type": "unquoted_field",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "field_8",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "quoted_field",
+          "named": true
+        },
+        {
+          "type": "unquoted_field",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "field_9",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "quoted_field",
+          "named": true
+        },
+        {
+          "type": "unquoted_field",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "field_overflow",
     "named": true,
     "fields": {},
     "children": {
@@ -47,7 +237,47 @@
       "required": true,
       "types": [
         {
-          "type": "field",
+          "type": "field_1",
+          "named": true
+        },
+        {
+          "type": "field_10",
+          "named": true
+        },
+        {
+          "type": "field_2",
+          "named": true
+        },
+        {
+          "type": "field_3",
+          "named": true
+        },
+        {
+          "type": "field_4",
+          "named": true
+        },
+        {
+          "type": "field_5",
+          "named": true
+        },
+        {
+          "type": "field_6",
+          "named": true
+        },
+        {
+          "type": "field_7",
+          "named": true
+        },
+        {
+          "type": "field_8",
+          "named": true
+        },
+        {
+          "type": "field_9",
+          "named": true
+        },
+        {
+          "type": "field_overflow",
           "named": true
         }
       ]
